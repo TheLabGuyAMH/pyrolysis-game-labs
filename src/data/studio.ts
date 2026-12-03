@@ -1,15 +1,15 @@
 export const studio = {
   name: "Pyrolysis Game Labs",
-  github: "https://github.com/AnthonyHinojosa77",
-  githubLabel: "github.com/AnthonyHinojosa77",
+  github: "https://github.com/TheLabGuyAMH",
+  githubLabel: "github.com/TheLabGuyAMH",
   handles: {
-    github: "github.com/AnthonyHinojosa77",
+    github: "github.com/TheLabGuyAMH",
     play: "Cosmic Conquest",
     x: "@ForwardLensFL",
   },
   links: {
-    github: "https://github.com/AnthonyHinojosa77",
-    play: "https://anthonyhinojosa77.github.io/Cosmic-Conquest/",
+    github: "https://github.com/TheLabGuyAMH",
+    play: "https://thelabguyamh.github.io/Cosmic-Conquest/",
     x: "https://x.com/ForwardLensFL",
   },
 } as const;
@@ -70,7 +70,7 @@ export const games: Game[] = [
       "A robot waiter at a space diner counter, holding a burger, with a neon menu behind the patrons.",
     stillCaption: "The space diner. Click the room, leave something for the next visitor.",
     alt: "Pulp magazine cover for Cosmic Conquest: a rocket, a city of tomorrow, and a robot waitress at the Cosmo Cafe.",
-    href: "https://anthonyhinojosa77.github.io/Cosmic-Conquest/",
+    href: "https://thelabguyamh.github.io/Cosmic-Conquest/",
   },
 ];
 
